@@ -2,6 +2,12 @@
 
 Responsive React + TypeScript + Tailwind CSS v4 concept for the Campus Complaint Management System.
 
+## Live Demo
+
+**[Open CampusCare](https://melodic-daffodil-4a866d.netlify.app/)**
+
+Hosted on Netlify: https://melodic-daffodil-4a866d.netlify.app/
+
 ## Run
 Requires Node.js 20+.
 ```bash
